@@ -1,0 +1,19 @@
+# Bỏ thư mục node_modules
+node_modules/
+
+# Bỏ file/tệp cấu hình môi trường
+.env
+
+# Bỏ log files
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+pnpm-debug.log
+
+# Bỏ các thư mục build tạm
+dist/
+build/
+
+# Bỏ hệ điều hành tạo ra
+.DS_Store
+Thumbs.db
